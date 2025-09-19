@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <mapping path="/*" name="web" decorator="/decorators/web.jsp"/>
+    <mapping path="/admin/*" name="admin" decorator="/decorators/admin.jsp"/> <!-- Nếu cần admin layout riêng -->
+    <mapping path="/api*" exclude="true"/>
+</sitemesh>
